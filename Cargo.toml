@@ -1,0 +1,9 @@
+[package]
+name = "linux-power-meter-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+battery = "0.7.8"
+nvml-wrapper = "0.11.0"
+x86 = "0.52.0"
